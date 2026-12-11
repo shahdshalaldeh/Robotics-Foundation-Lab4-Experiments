@@ -1,7 +1,7 @@
 # Robotics-Foundation-Lab4-Experiments
-Robotics Foundation – Arduino Lab 4: Ultrasonic Sensor Experiments
+Robotics Foundation – Arduino Lab 4: Ultrasonic Sensor Experiments 
 
-About the Project
+About the Project :
 
 This repository contains four practical experiments completed as part of the Robotics Foundation course. The experiments focus on using Arduino Uno and the HC-SR04 ultrasonic sensor to measure distance, detect nearby objects, and control electronic components based on sensor readings.
 
